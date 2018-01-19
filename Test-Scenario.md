@@ -8,6 +8,8 @@ From the photo,
      Hence, we need to find the best way to reach that place.
 
 First of all we need to find out the **ideal distance**, 
+
+
      The **ideal distance** can be find as the formula, **d_ideal** = sqrt(( ((current->data->x - end->data->x)*(current->data->x - end->data->x)) + ((current->data->y - end->data->y)*(current->data->y - end->data->y)) )
 
 Then, we need to set an **optimal distance** for it,
