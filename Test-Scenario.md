@@ -23,4 +23,5 @@ So, the shortest way to reach the destination point from starting point will be:
 
       **Sarawak > Sabah > Melaka**
  
+And also, the total distance travel along from Sarawak to Melaka also will be return correctly, it will not return the value which takes the longer distance one.
 
