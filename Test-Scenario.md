@@ -3,6 +3,7 @@
 From the A Star Search, we know that we need to search the shortest way to reach the ending point.
 
 From the photo, 
+
      We set our **starting point** as Sarawak , and the **destination point** as Melaka.
      We can see that there is 2 possible way to reach **Melaka**. Hence, we need to find the best way to reach that place.
 
@@ -10,11 +11,13 @@ First of all we need to find out the **ideal distance**,
      The **ideal distance** can be find as the formula, **d_ideal** = sqrt(( ((current->data->x - end->data->x)*(current->data->x - end->data->x)) + ((current->data->y - end->data->y)*(current->data->y - end->data->y)) )
 
 Then, we need to set an **optimal distance** for it,
+
      d_opt = d_ideal * 150%
 
 Hence, we know that if the distance between the starting node to the next node is exceeding the d_opt will no be consider as a route to reach the final destination point.
 
 So, the shortest way to reach the destination point from starting point will be:
+
       **Sarawak > Sabah > Melaka**
  
 
