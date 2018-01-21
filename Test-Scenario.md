@@ -15,7 +15,7 @@ The **ideal distance** can be find as the formula,
 
 Then, we need to set an **optimal distance** for it,
 
-     d_opt = d_ideal * 150%
+     d_opt = d_ideal * 300%
 
 Hence, we know that if the distance between the starting node to the next node is exceeding the d_opt will no be consider as a route to reach the final destination point.
 
